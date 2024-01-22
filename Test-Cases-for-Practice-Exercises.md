@@ -124,3 +124,9 @@ Please do not use line breaks in the description, as this might mess with the te
 
 While updating old test files, it might be helpful to restructure them to make updates easier in the future.
 
+## Test creation helper tool
+
+There is a [branch][helper-tool-branch], that has a creation helper tool in the bin directory, that might be helpful.
+
+[helper-tool-branch]: https://github.com/exercism/cpp/tree/feat--practice-exercise-generator/bin
+
