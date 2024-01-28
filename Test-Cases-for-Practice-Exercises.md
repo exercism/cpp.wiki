@@ -1,4 +1,4 @@
-Exercism has two kinds of exercises [practice](https://exercism.org/docs/building/tracks/practice-exercises) and concept.
+Exercism has two kinds of exercises: [practice](https://exercism.org/docs/building/tracks/practice-exercises) and concept.
 Concept exercises are tailored to fit a specific teaching goal and their tests can be fitted accordingly.
 
 Practice exercises are either made for the track, or they come from Exercism's general pool.
@@ -80,7 +80,7 @@ The toml file contains the uuids and the descriptions from the currently impleme
 
 ## Update process 
 
-With Exercism's [configlet ](https://exercism.org/docs/building/configlet) tool it is possible to [sync](https://exercism.org/docs/building/configlet/sync) the toml file with the canocical data file.
+With Exercism's [configlet](https://exercism.org/docs/building/configlet) tool it is possible to [sync](https://exercism.org/docs/building/configlet/sync) the toml file with the canonical data file.
 A report is generated to show which tests have not been implemented yet.
 
 ## Test structure
@@ -106,21 +106,21 @@ TEST_CASE("up_to_100")
 If a new test is added to the canonical data, each require has to be compared to the implemented test.
 Comparing the toml file information with the canonical data and the tests is a very manual process.
 
-## Struture recommendation
+## Structure recommendation
 
 To facilitate the work of maintaining test cases, the structure is easier to generate and check with the following structure:
 
 ```cpp
 TEST_CASE("%%description%%", "[%%property%%][%%uid%%]") {
-        TYPE expeted{%%expected%%};
-	REQUIRE(%%exercise_slug%%::%%property%%(%%inputs%%) == expeted);
+        TYPE expected{%%expected%%};
+	REQUIRE(%%exercise_slug%%::%%property%%(%%inputs%%) == expected);
 }
 ```
 
 While the specific implementation can be very different from test to test, it generally should include the description, the property and the uuid in the `TEST_CASE` line, to facilitate (future) automation.
 Please do not use line breaks in the description, as this might mess with the test result display on the website.
 
-## Handling of old tests scenarios
+## Handling of old test scenarios
 
 While updating old test files, it might be helpful to restructure them to make updates easier in the future.
 
